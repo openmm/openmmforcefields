@@ -12,7 +12,7 @@ class Amber(StrEnum):
     FF14IPQ = "amber/ff14ipq.xml"
     FF98 = "amber/ff98.xml"
     PROTEIN_FF15IPQ = "amber/protein.ff15ipq.xml"
-    PROTEIN_FF15IPQ-VAC = "amber/protein.ff15ipq-vac.xml"
+    PROTEIN_FF15IPQ_VAC = "amber/protein.ff15ipq-vac.xml"
     RNA_YIL = "amber/RNA.YIL.xml"
     TIP3PFB_IOD_MULTIVALENT = "amber/tip3pfb_IOD_multivalent.xml"
     PHOSFB18 = "amber/phosfb18.xml"
@@ -35,7 +35,7 @@ class Amber(StrEnum):
     SPCE_HFE_MULTIVALENT = "amber/spce_HFE_multivalent.xml"
     OPC3_STANDARD = "amber/opc3_standard.xml"
     TIP4PEW_STANDARD = "amber/tip4pew_standard.xml"
-    GLYCAM_06J-1 = "amber/GLYCAM_06j-1.xml"
+    GLYCAM_06J_1 = "amber/GLYCAM_06j-1.xml"
     TIP4PEW_HFE_MULTIVALENT = "amber/tip4pew_HFE_multivalent.xml"
     TIP4PFB_HFE_MULTIVALENT = "amber/tip4pfb_HFE_multivalent.xml"
     RNA_OL3 = "amber/RNA.OL3.xml"
@@ -61,7 +61,8 @@ class Amber(StrEnum):
     FFAM1 = "amber/ffAM1.xml"
     PROTEIN_FF14SBONLYSC = "amber/protein.ff14SBonlysc.xml"
     TIP4PFB_IOD_MULTIVALENT = "amber/tip4pfb_IOD_multivalent.xml"
-    
+
+
 class AmberIons(StrEnum):
     IONS234LM_IOD_SPCE = "amber/ions/ions234lm_iod_spce.xml"
     IONSLM_126_FB4 = "amber/ions/ionslm_126_fb4.xml"
@@ -92,7 +93,8 @@ class AmberIons(StrEnum):
     IONSLM_HFE_OPC = "amber/ions/ionslm_hfe_opc.xml"
     IONS234LM_126_TIP3P = "amber/ions/ions234lm_126_tip3p.xml"
     IONS1LM_126_SPCE = "amber/ions/ions1lm_126_spce.xml"
-    IONSLM_HFE_FB4 = "amber/ions/ionslm_hfe_fb4.xml"    
+    IONSLM_HFE_FB4 = "amber/ions/ionslm_hfe_fb4.xml"
+
 
 class Charmm(StrEnum):
     CHARMM36_PROTEIN_D = "charmm/charmm36_protein_d.xml"
