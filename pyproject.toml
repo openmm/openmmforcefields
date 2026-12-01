@@ -11,7 +11,7 @@ authors = [
   { name = "Peter Eastman", email = "peastman@stanford.edu" },
 ]
 license = "MIT"
-keywords = ["molecular mechanics", "forcefield", "OpenMM", "AMBER", "CHARMM", "GAFF", "OpenFF"]
+keywords = ["molecular mechanics", "forcefield", "OpenMM", "AMBER", "CHARMM", "GAFF", "OpenFF", "OpenFF", "open force field"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Topic :: Utilities",
