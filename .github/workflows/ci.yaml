@@ -147,6 +147,9 @@ jobs:
           wheels=(dist/*.whl)
           test "${#wheels[@]}" -eq 1
 
+          # Install ambertools from PyPI Test
+          python -m pip install omsf-ambertools --index-url https://test.pypi.org/simple/
+
           # Install the actual wheel and resolve dependencies
           # from pyproject.toml, including both optional extras.
           python -m pip install "${wheels[0]}[test,gaff]"

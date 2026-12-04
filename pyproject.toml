@@ -38,6 +38,7 @@ test = [
 ]
 gaff = [
     "parmed",
+    "omsf-ambertools",
 ]
 
 [project.urls]
