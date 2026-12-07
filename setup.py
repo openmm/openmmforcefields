@@ -32,7 +32,7 @@ setup(
     classifiers=[
         "Development Status :: 3 - Alpha",
         "Topic :: Utilities",
-        "License :: OSI Approved :: MIT",
+        "License :: OSI Approved :: MIT License",
     ],
     # Don't install as an egg, since OpenMM can't find ffxml files if we do
     zip_safe=False,
@@ -44,6 +44,30 @@ setup(
     # Customize MANIFEST.in if the general case does not suit your needs
     # Comment out this line to prevent the files from being packaged with your software
     include_package_data=True,
+    install_requires=[
+        "lxml",
+        "numpy",
+        "openff-interchange>=0.4",
+        "openff-toolkit>=0.16.1",
+        "openff-units>=0.2",
+        "openmm>=8.5.1",
+        "pyyaml",
+        "tinydb",
+        "validators",
+    ],
+    extras_require={
+        "test": [
+            "pytest",
+            "pytest-cov",
+            "pytest-randomly",
+            "pytest-xdist",
+            "parmed",  # Needed for some SMIRNOFF tests
+        ],
+        "gaff": [
+            "parmed",
+            "omsf-ambertools",
+        ],
+    },
     # Allows `setup.py test` to work correctly with pytest
     setup_requires=[] + pytest_runner,
     entry_points={
